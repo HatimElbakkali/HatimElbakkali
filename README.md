@@ -17,7 +17,7 @@ I'm a Full-Stack Development student at CMC Tangier, Morocco, as part of the Exc
 
 ## 🌐 Portfolio
 
-Explore my projects, skills, and development journey:
+Discover my work, get to know me better, and explore my education, skills, and projects:
 
 <p align="center">
   <a href="https://hatimelbakkali.web.app/" target="_blank">
