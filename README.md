@@ -15,8 +15,20 @@ I'm a Full-Stack Development student at CMC Tangier, Morocco, as part of the Exc
 
 ---
 
+## 🌐 Portfolio
+
+Explore my projects, skills, and development journey:
+
+<p align="center">
+  <a href="https://hatimelbakkali.web.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-003176?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
+
+---
+
 ## 📬 Connect With Me
 
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/hatim-elbakkali-ba750a380/)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/hatimelbakkali/)
 [![Instagram](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/hatim._.elbakkali/)
 [![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:hatim.elbakkali.dev@gmail.com)
