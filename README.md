@@ -21,13 +21,9 @@ Explore my projects, skills, and development journey:
 
 <p align="center">
   <a href="https://hatimelbakkali.web.app/" target="_blank">
-    <img
-      src="LINK_TO_YOUR_PORTFOLIO_LOGO"
-      alt="Portfolio Logo"
-      width="35"
-      height="35"
-    />
-    <strong> Visit My Portfolio</strong>
+    <img src="./logo-64.webp" width="45" height="45" alt="HE Portfolio Logo"/>
+    <br/>
+    <strong>Visit My Portfolio ↗</strong>
   </a>
 </p>
 
