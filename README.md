@@ -21,7 +21,13 @@ Explore my projects, skills, and development journey:
 
 <p align="center">
   <a href="https://hatimelbakkali.web.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Visit_My_Portfolio-003176?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+    <img
+      src="LINK_TO_YOUR_PORTFOLIO_LOGO"
+      alt="Portfolio Logo"
+      width="35"
+      height="35"
+    />
+    <strong> Visit My Portfolio</strong>
   </a>
 </p>
 
