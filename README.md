@@ -6,7 +6,7 @@
 ## 👨‍💻 About Me:
 
 - 🎓 Full-Stack Development student at CMC Tangier, Morocco (Excellence Class).
-- 💻 Passionate about building modern and functional web applications.
+- 💻 Passionate about building secure, scalable, and high-performance web applications.
 - 🚀 Continuously learning new technologies and improving my development skills.
 - 🎯 Interested in clean code, problem-solving, and software development.
 
